@@ -1,6 +1,6 @@
 FROM nvidia/cuda:11.7.1-cudnn8-runtime-ubuntu20.04
 
-LABEL maintainer="tuandung12092002@gmail.com"
+LABEL maintainer="75377334+tuandung222@users.noreply.github.com"
 LABEL version="1.0"
 LABEL description="CLIP HAR Inference and App Container"
 

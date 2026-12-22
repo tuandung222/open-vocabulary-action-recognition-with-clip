@@ -17,7 +17,7 @@ setup(
     long_description=long_description,
     long_description_content_type="text/markdown",
     author="tuandung12092002",
-    author_email="tuandung12092002@gmail.com",
+    author_email="75377334+tuandung222@users.noreply.github.com",
     url="https://github.com/tuandung12092002/CLIP_HAR_PROJECT",
     packages=find_packages(),
     classifiers=[
